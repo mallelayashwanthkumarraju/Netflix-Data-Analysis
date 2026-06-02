@@ -1,0 +1,10 @@
+--- READING CSV THE HARD WAY ---
+['Title', 'Year', 'Rating']
+['Stranger Things', '2016', '8.7']
+['The Crown', '2016', '8.6']
+['Bridgerton', '2020', '7.3']
+
+--- CONCLUSION ---
+This output is just a list of text strings.
+We cannot easily filter for 'Year > 2018' or calculate averages.
+We need a better tool.

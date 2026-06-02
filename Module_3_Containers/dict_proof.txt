@@ -1,0 +1,2 @@
+--- USER PROFILE ---
+{'name ': 'Uday', 'favorite_movie': 'NOHWERE', 'subcriber_years': 2, 'is_active': True}

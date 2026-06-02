@@ -1,0 +1,5 @@
+--- PRETTY PRINT (Easy to read) ---
+[{'rating': 8.7, 'seasons': 4, 'title': 'Stranger Things', 'year': 2016},
+ {'rating': 8.6, 'seasons': 6, 'title': 'The Crown', 'year': 2016},
+ {'rating': 8.0, 'seasons': 1, 'title': 'Squid Game', 'year': 2021},
+ {'rating': 8.5, 'seasons': 4, 'title': 'Ozark', 'year': 2017}]

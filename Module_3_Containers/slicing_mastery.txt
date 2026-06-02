@@ -1,0 +1,11 @@
+--- TOP 5 TRENDING ---
+['Stranger Things', 'The Crown', 'Ozark', 'Squid Game', 'Bridgerton']
+
+--- MIDDLE OF THE PACK ---
+['The Witcher', 'Narcos', 'Black Mirror']
+
+--- THE LAST FEW ---
+['Black Mirror', 'Dark', 'Mindhunter']
+
+ ---- Top 3 Trending Movies ----
+['Stranger Things', 'The Crown', 'Ozark']

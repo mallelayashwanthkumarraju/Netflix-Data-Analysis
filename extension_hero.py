@@ -19,3 +19,5 @@ print("--- EXTENSION CHECK ---")
 print(f"The value of Pi is: {pi_value}")
 print(f"Current System Time: {current_time}")
 print("If you see this, the Python Extension is happy!")
+print("HELLO WORLD")
+      

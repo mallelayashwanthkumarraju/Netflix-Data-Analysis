@@ -1,0 +1,17 @@
+--- STARTING COCKPIT TOUR ---
+🔍 Locating: Activity Bar...
+   -> DEFINITION: Far left icons. Switches modes (Search, Git, Extensions).
+----------------------------------------------------------------------------------------------------
+🔍 Locating: Explorer...
+   -> DEFINITION: The file tree next to the activity bar. Your navigation map.
+----------------------------------------------------------------------------------------------------
+🔍 Locating: Editor Group...
+   -> DEFINITION: The main center screen. Where you type code.
+----------------------------------------------------------------------------------------------------
+🔍 Locating: Status Bar...
+   -> DEFINITION: The bottom blue strip. Shows line numbers and Python version.
+----------------------------------------------------------------------------------------------------
+🔍 Locating: Terminal...
+   -> DEFINITION: The panel at the bottom. Where code output appears.
+----------------------------------------------------------------------------------------------------
+--- TOUR COMPLETE ---

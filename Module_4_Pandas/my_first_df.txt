@@ -1,0 +1,4 @@
+  favorite_foods  price
+0          Pizza     10
+1          Sushi     20
+2          Tacos      5
