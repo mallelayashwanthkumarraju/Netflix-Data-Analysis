@@ -1,0 +1,19 @@
+
+========================================
+NETFLIX DATA ANALYSIS REPORT
+========================================
+Total Content Analyzed: 8793 items
+
+--- TOP 5 PRODUCING COUNTRIES ---
+country
+United States     2812
+India              972
+World              829
+United Kingdom     418
+Japan              243
+
+--- INSIGHTS ---
+The #1 producer is United States.
+They contributed 2812 titles.
+This represents 31.98% of the entire catalog.
+========================================

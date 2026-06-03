@@ -1,0 +1,16 @@
+# --- DATA ---
+# Ignore all CSV files (The raw data)
+*.csv
+*.xlsx
+*.json
+
+# --- SYSTEM JUNK ---
+# Ignore Mac system files
+.DS_Store
+
+# Ignore Python compiled files (Automatic junk Python creates)
+__pycache__/
+
+# --- SECURITY ---
+# Ignore environment variables (passwords/keys)
+.env

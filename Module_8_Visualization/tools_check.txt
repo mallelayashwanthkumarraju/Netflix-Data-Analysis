@@ -1,0 +1,6 @@
+--- VISUALIZATION TOOLBOX CHECK ---
+✅ Pandas Version: 3.0.3
+✅ Matplotlib Version: 3.10.9
+✅ Seaborn Version: 0.13.2
+✅ Canvas Created: Figure(640x480)
+✅ Data Loaded: 8793 rows ready for plotting.
